@@ -46,9 +46,9 @@ HTML and JavaScript form with validation features.
 
 ## 🌐 Connect With Me
 
-📧 Email: your-email@example.com  
-💼 LinkedIn: https://linkedin.com/in/yourprofile  
-🐙 GitHub: https://github.com/yourusername
+📧 Email: mskarthik298@gmail.com  
+💼 LinkedIn: https://www.linkedin.com/in/karthik-m-s-4a3b40256/ 
+🐙 GitHub: https://github.com/Karthikmoolemane
 
 ---
 
