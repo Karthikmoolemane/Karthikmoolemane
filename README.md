@@ -1,4 +1,7 @@
 ## Hi there 👋
+<h1>Karthik M S</h1>
+<h3>i am a Java Fullstack Developer</h3>
+
 
 <!--
 **Karthikmoolemane/Karthikmoolemane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
